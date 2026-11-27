@@ -441,4 +441,12 @@ document.getElementById('stTaskInput').addEventListener('keydown',e=>{if(e.key==
 stRenderTimer();stRenderTasks();
 
 </script>
+ <script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("/LearnSpark-Next/sw.js")
+        .catch((error) => console.log("Service worker registration failed:", error));
+    });
+  }
+</script> 
 </body></html>
